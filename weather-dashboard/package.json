@@ -50,5 +50,8 @@
     "linux": {
       "target": ["AppImage", "deb"]
     }
+  },
+  "overrides": {
+    "tar": "8.1.8"
   }
 }
